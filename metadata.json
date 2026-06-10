@@ -1,0 +1,6 @@
+{
+  "name": "Pharmacy Management System",
+  "description": "A professional Pharmacy Management System for Pakistan, featuring a digital POS, stock alerts, expiry monitoring, supplier tracking, purchase module, and financial reports in PKR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
